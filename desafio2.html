@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <header>
+        <h2>Enigma del escaner.</h2>
+        <nav>
+           <ul>
+               <li><a href="index.html">1. El Bot de Bienvenida</a></li>
+               <li><a href="desafio2.html">2. El Enigma del Escáner</a></li>
+               <li><a href="desafio3.html">3. La Fábrica de Tiempo</a></li>
+               <li><a href="desafio4.html">4. Escudo Financiero</a></li>
+               <li><a href="desafio5.html">5. El Oráculo Dinámico</a></li>
+           </ul>
+       </nav>
+           </header>
+
+           <p id="resultado"></p>
+
+           <script>
+           // Pedir dato
+           let dato = prompt("Escribe un número:");
+           
+           // Verificar si es número
+           if (isNaN(dato)) {
+               document.getElementById("resultado").innerHTML = " No puedes escribir letras";
+           } else {
+               let tipo = typeof dato;
+               document.getElementById("resultado").innerHTML =
+               "Valor: " + dato + "<br>Tipo de dato: " + tipo;
+           }
+           </script>
+           
+           </body>
+           </html>

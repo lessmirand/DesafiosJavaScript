@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Oráculo del dinamico.</h2>
+<nav>
+    <ul>
+        <li><a href="index.html">1. El Bot de Bienvenida</a></li>
+        <li><a href="desafio2.html">2. El Enigma del Escáner</a></li>
+        <li><a href="desafio3.html">3. La Fábrica de Tiempo</a></li>
+        <li><a href="desafio4.html">4. Escudo Financiero</a></li>
+        <li><a href="desafio5.html">5. El Oráculo Dinámico</a></li>
+    </ul>
+</nav>
+
+<button onclick="predecir()">Ver predicción</button>
+
+<p id="resultado"></p>
+
+<script>
+
+let predicciones = [
+    "Te vas a mojar en lluvia",
+    "Te vas a ganar la loto",
+    "Te va a cagar un paloma",
+    "Te vas a encontrar mil pesos en la calle",
+    "No te vas a recordar de un contraseña importante"
+];
+
+
+function predecir() {
+    let numero = Math.floor(Math.random() * predicciones.length);
+    let frase = predicciones[numero];
+
+    document.getElementById("resultado").innerHTML = frase;
+
+    console.log("Predicción emitida con éxito");
+}
+</script>
+
+</body>
+</html>
